@@ -45,6 +45,14 @@ Install dependencies:
 
     python main.py
 
+The example prints the distance from (3, 4) to the origin, whether the
+point lies strictly inside the rectangle from (0, 0) to (5, 6), and the
+rectangle's area. Points on edges or corners count as outside.
+
+    5.0
+    True
+    30
+
 ## Project status
 
 Under development.
