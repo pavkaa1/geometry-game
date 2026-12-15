@@ -53,6 +53,14 @@ rectangle's area. Points on edges or corners count as outside.
     True
     30
 
+## Run the unit tests
+
+From the project root, run the following command with the virtual environment active:
+
+    python -m unittest discover -s tests -v
+
+GitHub Actions runs the same command after starting the application.
+
 ## Project status
 
 Under development.
